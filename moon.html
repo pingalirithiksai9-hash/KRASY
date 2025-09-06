@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Srikakulam Tourism</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background-image: url("moonbg.jpg");
+	background-size: cover;
+    }
+
+    header {
+      background-color: #0077b6;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #023e8a;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 14px 25px;
+      display: block;
+      transition: background-color 0.3s ease;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      background-color: #90e0ef;
+      color: black;
+      border-radius: 6px;
+    }
+
+    .main {
+      padding: 20px;
+      text-align: center;
+    }
+
+    .main h2 {
+      margin-bottom: 30px;
+      color: gold;
+    }
+
+    .card-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 250px;
+      box-sizing: border-box;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #0077b6;
+    }
+
+    .card a {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 15px;
+      background-color: #0077b6;
+      color: white;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+
+    .card a:hover {
+      background-color: #00b4d8;
+    }
+
+    footer {
+      background-color: #023e8a;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        width: 90%;
+      }
+
+      nav a {
+        padding: 10px 15px;
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+
+<div class="main">
+    <h2>Devotional Places in Srikakulam</h2>
+
+   <div class="card-container">
+      <div class="card">
+        <h3>Jamia Masjid</h3>
+        <p>a symbolic gesture of Islamic power across India.</p>
+        <a href="moon1.html">Explore</a>
+      </div>
+   <div class="card">
+        <h3>Hazrat Bangesha Dargah</h3>
+        <p>the Sufi saint Hazrat Bangesha Hussaini</p>
+        <a href="moon2.html">Explore</a>
+      </div>
+    <div class="card">
+      <h3>Madeena baba dargah</h3>
+      <p>It's a place of spiritual significance</p>
+      <a href="moon3.html">Explore</a>
+    </div>
+  </div>
